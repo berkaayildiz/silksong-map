@@ -62,3 +62,13 @@ src/
 public/map/             location data, sprites, note pins, fonts, images, tiles
 data/tracker.json       your saved progress (created automatically)
 ```
+
+## Screenshots
+
+| **Map overview** | **All locations** |
+| :---: | :---: |
+| ![Map overview](docs/screenshots/map-overview.jpg) | ![All locations](docs/screenshots/all-locations.jpg) |
+| **Zoomed in** | **Zoomed in with locations** |
+| ![Zoomed in](docs/screenshots/zoomed-in.jpg) | ![Zoomed in with locations](docs/screenshots/zoomed-in-locations.jpg) |
+| **Location details** | **Found locations faded out** |
+| ![Location details](docs/screenshots/location-details.jpg) | ![Found locations faded out](docs/screenshots/found-locations.jpg) |
